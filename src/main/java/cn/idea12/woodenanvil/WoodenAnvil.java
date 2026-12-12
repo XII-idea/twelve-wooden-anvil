@@ -21,6 +21,6 @@ public class WoodenAnvil {
         WoodenAnvilRegistry.TABS.register(modEventBus);
 
         // 注册配置文件
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
     }
 }

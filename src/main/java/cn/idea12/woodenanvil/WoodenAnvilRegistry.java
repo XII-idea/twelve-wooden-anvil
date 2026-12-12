@@ -12,7 +12,7 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.CookingFuel;
 import net.minecraft.world.level.block.AnvilBlock;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.storage.loot.providers.number.floats.ResolvableFloat;
@@ -120,7 +120,7 @@ public class WoodenAnvilRegistry {
                 BlockBehaviour.Properties.of()
                         .mapColor(MapColor.WOOD)
                         .strength(3.0F, 3.0F)
-                        .sound(SoundType.WOOD)
+                        .sound(BlockSoundSets.WOOD)
                         .setId(blockKey),
                 displayName
         ));
