@@ -36,7 +36,7 @@
 
 - Java 25
 - Minecraft 26.3
-- NeoForge 26.3.x
+- NeoForge 26.3.0.119
 
 ## 许可证
 
