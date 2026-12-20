@@ -23,6 +23,7 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
+releases/
 
 ###Reasonix###
 .reasonix/
